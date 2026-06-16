@@ -1,2 +1,2 @@
 # NestJS
-Learning NestJS
+Learning NestJS using tutorial
